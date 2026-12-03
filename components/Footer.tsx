@@ -1,3 +1,5 @@
+import CurrentYear from './CurrentYear';
+
 // Same markup as the original Elementor footer template (id 773) so its styles apply unchanged.
 export default function Footer() {
   return (
@@ -27,7 +29,7 @@ export default function Footer() {
                   <div className="elementor-element elementor-element-a521568 elementor-widget elementor-widget-copyright">
                     <div className="elementor-widget-container">
                       <div className="hfe-copyright-wrapper">
-                        <span>Copyright © 2024 KLL Global Resources, LLC</span>
+                        <span>Copyright © <CurrentYear /> KLL Global Resources, LLC</span>
                       </div>
                     </div>
                   </div>
