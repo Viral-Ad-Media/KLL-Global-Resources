@@ -64,7 +64,7 @@ export const organizationJsonLd = {
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/wp-content/uploads/2020/04/KLL-Logo_Artboard-2.png`,
   email: 'aziz@kllglobalresources.com',
-  telephone: '+1-877-646-4339',
+  telephone: '+1-877-588-3214',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '1700 South Highway 6 #240',
@@ -75,7 +75,7 @@ export const organizationJsonLd = {
   },
   contactPoint: {
     '@type': 'ContactPoint',
-    telephone: '+1-877-646-4339',
+    telephone: '+1-877-588-3214',
     email: 'aziz@kllglobalresources.com',
     contactType: 'customer service',
   },
