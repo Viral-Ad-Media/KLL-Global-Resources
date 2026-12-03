@@ -4,6 +4,22 @@ export default function Footer() {
     <footer id="colophon" role="contentinfo">
       <div className="footer-width-fixer">
         <div className="elementor elementor-773">
+          <section className="kll-footer-contact" aria-label="Contact details">
+            <ul className="kll-footer-contact-list">
+              <li>
+                <span className="kll-footer-contact-label">Call us</span>
+                <a href="tel:+18775883214">(877) 588-3214</a>
+              </li>
+              <li>
+                <span className="kll-footer-contact-label">Email</span>
+                <a href="mailto:aziz@kllglobalresources.com">aziz@kllglobalresources.com</a>
+              </li>
+              <li>
+                <span className="kll-footer-contact-label">Visit</span>
+                <address>1700 South Highway 6 #240, Houston, Texas 77083</address>
+              </li>
+            </ul>
+          </section>
           <section className="elementor-section elementor-top-section elementor-element elementor-element-b9a8a14 elementor-section-boxed elementor-section-height-default">
             <div className="elementor-container elementor-column-gap-default">
               <div className="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-150417b">

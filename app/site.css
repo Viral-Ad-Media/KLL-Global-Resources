@@ -148,3 +148,19 @@ iframe.elementor-video { width: 100%; aspect-ratio: 16 / 9; height: auto; border
   /* Wide tables scroll sideways inside the page instead of widening it. */
   .elementor-widget-text-editor table { display: block; max-width: 100%; overflow-x: auto; }
 }
+
+/* Footer contact row (phone, email, address) above the copyright line. Same navy as the
+   original footer section; a thin rule separates it from the copyright row. */
+.kll-footer-contact { background-color: #283d62; color: #fff; padding: 30px 20px 0; }
+.kll-footer-contact-list {
+  max-width: 1220px; margin: 0 auto; padding: 0 0 24px; list-style: none;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 48px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2); text-align: center;
+}
+.kll-footer-contact-list li { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.kll-footer-contact-label { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; opacity: 0.7; }
+.kll-footer-contact-list a, .kll-footer-contact-list address { color: #fff; font-style: normal; margin: 0; }
+.kll-footer-contact-list a:hover, .kll-footer-contact-list a:focus { color: #fff; text-decoration: underline; }
+@media (max-width: 767px) {
+  .kll-footer-contact-list { flex-direction: column; gap: 14px; }
+}
