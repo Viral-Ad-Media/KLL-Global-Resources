@@ -6,7 +6,7 @@ export const dynamic = 'force-static';
 
 // Date of the last content update, shown to search engines as <lastmod>.
 // Bump it when page content changes.
-const LAST_MODIFIED = '2026-11-10';
+const LAST_MODIFIED = '2026-12-07';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [...pages].sort((a, b) => a.path.localeCompare(b.path)).map((p) => {
