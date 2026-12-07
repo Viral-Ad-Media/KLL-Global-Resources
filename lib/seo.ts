@@ -1,9 +1,11 @@
 import seoJson from '@/content/seo.json';
 import { pages, pageUrl, type PageMeta } from '@/lib/content';
 
-// Production address of the site. Canonical URLs, the sitemap, robots.txt and
-// structured data are all built from this, so change it here if the domain changes.
-export const SITE_URL = 'https://kllglobalresources.com';
+// Production address of the site. Canonical URLs, the sitemap, robots.txt, Open Graph
+// URLs and structured data are all built from this, so change it here if the domain changes.
+// It must be the host Vercel serves without a redirect: in the Vercel project the bare
+// kllglobalresources.com 308-redirects to www, so every URL here uses www.
+export const SITE_URL = 'https://www.kllglobalresources.com';
 export const SITE_NAME = 'KLL Global Resources, LLC';
 const SHORT_NAME = 'KLL Global Resources';
 
