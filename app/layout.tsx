@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -12,13 +12,23 @@ export const metadata: Metadata = {
   title: SITE_NAME,
   applicationName: SITE_NAME,
   formatDetection: { telephone: false, email: false, address: false },
+  // Brand icons, generated from the KLL logo by scripts/make-brand-icons.py.
   icons: {
-    icon: [{ url: '/icon.png', type: 'image/png', sizes: '512x512' }],
-    apple: '/apple-icon.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '16x16 32x32 48x48' },
+      { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
+      { url: '/icon.png', type: 'image/png', sizes: '512x512' },
+    ],
+    apple: [{ url: '/apple-icon.png', type: 'image/png', sizes: '180x180' }],
   },
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { title: 'KLL Global', statusBarStyle: 'default' },
   openGraph: { siteName: SITE_NAME, locale: 'en_US', type: 'website', images: [OG_IMAGE] },
-  twitter: { card: 'summary_large_image' },
+  twitter: { card: 'summary_large_image', images: [OG_IMAGE] },
 };
+
+// Colours the browser bar on phones in the brand navy.
+export const viewport: Viewport = { themeColor: '#283d62' };
 
 // Body classes carried over from the WordPress (Astra + Elementor) theme so the
 // original stylesheet keeps applying to the page content.

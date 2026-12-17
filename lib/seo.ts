@@ -10,7 +10,8 @@ export const SITE_NAME = 'KLL Global Resources, LLC';
 const SHORT_NAME = 'KLL Global Resources';
 
 // 1200x630 share image used for link previews (Facebook, LinkedIn, X, WhatsApp...).
-export const OG_IMAGE = { url: '/og-image.png', width: 1200, height: 630, alt: SITE_NAME };
+// Bump ?v= when the picture changes so those sites fetch the new one instead of their cached copy.
+export const OG_IMAGE = { url: '/og-image.png?v=2', width: 1200, height: 630, alt: SITE_NAME };
 
 // Indexing hints for real pages (the 404 page gets Next's own noindex instead).
 export const ROBOTS = { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 } as const;
